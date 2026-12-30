@@ -47,4 +47,20 @@ Checking Data Types
 
 print(type(56))       # Output: <class 'int'>
 print(type("Hello"))  # Output: <class 'str'>
-  
+
+
+
+# globale variable that can be access throught the program.
+
+total=0     
+def newYearCollection(v):
+    global total
+    amt=100  # Local variable can't be access from out of block
+    amt+=v
+    total=total+v
+    print("Total = ",total)         # try tp access global variable outside the block of funtion.
+    print("AMT =",amt)              # try to access local vriable outside their block.
+
+    
+newYearCollection(500)      # amt = 600 ,   total= 500
+newYearCollection(1000)     # amt = 1100,   total= 1500
